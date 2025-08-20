@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-light-gray: #F7F8F9;
+  --color-primary: #6C25FF;
+  --color-pink-transparent: #E70B897B;
+  --color-white: #FFFFFF;
+  --color-white-light: #FAFAFA;
+  --color-dark: #1D2226;
+  --color-dark-gray: #74777B;
+  --color-red: #DD4A3D;
+  --color-primary-transparent: #6C25FF4B;
+
+
+  --color-border-light: #E5E5E5;
+  --color-border-subtle: #00000007;
+  --color-border-default: #CBCBCB;
+}
+
+@layer base {
+  * {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Rubik", sans-serif;
+  }
+}
+
+body {
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white-light);
+  padding-block: 30px;
+
+}
+
+.parent {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  /* ya jitni bhi height chahiye */
+}
+
+.parent> :last-child {
+  margin-top: auto;
+  /* last element ko neeche dhakel dega */
+}
+
+
+/* Radio button  */
+input[type="radio"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--color-border-default);
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+}
+
+input[type="radio"]:checked {
+  border-color: #642AF5;
+  background-color: #fff;
+}
+
+input[type="radio"]:checked:after {
+  content: "";
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #6C25FF;
+}
